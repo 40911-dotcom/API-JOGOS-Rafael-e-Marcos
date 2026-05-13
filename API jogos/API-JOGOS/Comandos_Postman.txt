@@ -1,0 +1,41 @@
+------------POST-----------
+"http://127.0.0.1:5000/Jogo"
+---------------------------
+
+Body - raw - JSON
+
+{
+  "titulo": "Minecraft",
+  "genero": "Sobrevivencia",
+  "desenvolvedor": "mojang",
+  "plataforma": "console, pc, mobile",
+}
+{
+   "titulo": "Call of Duty",
+   "genero": "Battle Royale",
+   "desenvolvedor": "Activision",
+   "plataforma": "console, pc, mobile, nintendo switch",
+}
+{
+   "titulo": "Fortnite",
+   "genero": "Battle Royale",
+   "desenvolvedor": "Epic Games",
+   "plataforma": "console, pc, mobile, nintendo switch",
+}
+{
+   "titulo": "Counter Strike",
+   "genero": "Tiro em primeira pessoa",
+   "desenvolvedor": "Valve Corporation",
+   "plataforma": "Pc",
+}
+{
+   "titulo": "Valorant",
+   "genero": "Jogo de Tiro Tático",
+   "desenvolvedor": "Riot Games",
+   "plataforma": "consoles da nova geração, Pc",
+}
+
+------------GET------------
+http://127.0.0.1:5000/Filme
+http://127.0.0.1:5000/Filme/1
+---------------------------
